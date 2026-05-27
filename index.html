@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title> Truth Table</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+  <h1> Truth Table</h1>
+
+  <p class="subtitle">
+    Matematika Diskrit - Muhamad Raihan - 2508277
+  </p>
+
+  <div class="card">
+
+    <div class="input-group">
+
+      <select id="operator">
+
+        <option value="and">
+          P ∧ Q (AND)
+        </option>
+
+        <option value="or">
+          P ∨ Q (OR)
+        </option>
+
+        <option value="not">
+          ¬P (NOT)
+        </option>
+
+        <option value="imp">
+          P → Q (IMPLIKASI)
+        </option>
+
+        <option value="bi">
+          P ↔ Q (BIIMPLIKASI)
+        </option>
+
+        <option value="xor">
+          P ⊕ Q (XOR)
+        </option>
+
+      </select>
+
+      <button onclick="generateTable()">
+        Generate
+      </button>
+
+      <button class="reset" onclick="resetTable()">
+        Reset
+      </button>
+
+    </div>
+
+    <div id="tableContainer"></div>
+
+    <div id="explanation"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
